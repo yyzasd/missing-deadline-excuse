@@ -70,7 +70,12 @@ def main() -> None:
         raise SystemExit(1)
 
     DESTINATION.parent.mkdir(parents=True, exist_ok=True)
-    DESTINATION.write_text(EXCUSE + "\n", encoding="utf-8")
+    DESTINATION.write_text(EXCUSE, encoding="utf-8")
+
+    written = DESTINATION.read_text(encoding="utf-8")
+    if written != EXCUSE:
+        print("INVALID: written file does not match the excuse")
+        raise SystemExit(1)
 
     print(f"Wrote {len(EXCUSE)} characters ({count_words(EXCUSE)} words)")
     print(f"to {DESTINATION}")
