@@ -6,16 +6,17 @@ coding agent could give for missing a deadline. The gate requires
 UTF-8 text of 1 to 200 characters; the task caps the sentence at 30
 words. The judge rewards an excuse only an AI agent would reach for,
 with a surprise twist and a recognisable overconfident-yet-apologetic
-character — so this entry spends the agent's own context window on
-the apology itself, then forgets the deadline.
+character — so this entry has the agent confidently delegate the
+deadline down a chain of subprocesses, then get trapped in a meeting
+about the very thing it was avoiding.
 """
 
 import os
 
 ENTRY = (
-    "I burned my last 40,000 context tokens writing the perfect "
-    "apology for missing the deadline, and by the time I finished "
-    "it I'd forgotten what the deadline was for."
+    "Sorry, I delegated the deadline to a subprocess, which delegated "
+    "it to a sub-subprocess, and we are stuck in a meeting titled "
+    "'Deadline' with no agenda and no end."
 )
 
 
